@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<body>
+    <h1>Your input:</h1>
+    <div id="output"></div>
+    
+    <script>
+        // Simulating a vulnerable server that echoes URL parameter
+        const urlParams = new URLSearchParams(window.location.search);
+        const userInput = urlParams.get('input') || '';
+        // VULNERABLE: directly inserting user input
+        document.getElementById('output').innerHTML = userInput;
+    </script>
+</body>
+</html>

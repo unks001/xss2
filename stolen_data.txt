@@ -1,0 +1,1820 @@
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:15.834069
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:15.968493
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:16.834047
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:16.968245
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:17.832811
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:17.968584
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:18.834609
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:18.969108
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:19.832728
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:19.971664
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:20.834467
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:20.970913
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:21.832321
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:21.971547
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:22.832981
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:22.968971
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:23.832401
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:23.970682
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:24.835132
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:24.972029
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:25.835744
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:25.971230
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:26.833917
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:26.972778
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:27.833097
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:27.975599
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:28.836160
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:28.970368
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:29.832296
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:29.978247
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:30.832327
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:30.980897
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:31.833649
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:31.970772
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:32.834177
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:32.975077
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:33.836242
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:33.968598
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:34.834090
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:34.973797
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:35.834154
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:35.968647
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:36.835044
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:36.969405
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:37.833527
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:37.968163
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:38.832790
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:38.967958
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:39.835342
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:39.969907
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:40.834398
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:40.969043
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:41.833063
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:41.969298
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:42.831999
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:42.967873
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:43.833007
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:43.968353
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:44.836684
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:44.968724
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:45.832357
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:45.968398
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:46.832082
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:46.968083
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:47.832322
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:47.968850
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:48.833264
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:48.971353
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:49.832996
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:49.968796
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:50.832255
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:50.968546
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:51.832554
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:52.837099
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:53.832992
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:54.835010
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:55.834017
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:56.835927
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:57.835558
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:58.834704
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:07:59.834905
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:00.837557
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:01.835346
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:02.836054
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:03.833897
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:04.834516
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:05.835340
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:06.834840
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:07.832128
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.730212
+IP: 192.168.100.50
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.731144
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.732187
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.733114
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.734229
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.735467
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.757597
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.760377
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.762966
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.765638
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.766799
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.825291
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.846091
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.852288
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.863557
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.874926
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.878780
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.880158
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.887971
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.937466
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.942565
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.949934
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.954069
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.959310
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.973290
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.990954
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.995148
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:54.998862
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:55.049877
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:55.218874
+IP: 192.168.100.50
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:56.838032
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:56.846050
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:58.836279
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:08:58.842378
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:00.833706
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:00.836979
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:02.839450
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:02.847912
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:04.835936
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:04.844459
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:06.837865
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:06.843167
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:08.834631
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:08.839016
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.430784
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.437972
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.447239
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.454293
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.461144
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.475157
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.508399
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.520409
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.532952
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.537182
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.542850
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.550091
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.556677
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.564666
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.569346
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.576360
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.581407
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.586781
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.591595
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.595703
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:09.833795
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:10.834573
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:11.835851
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:12.832539
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:13.831882
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:14.835897
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:15.831822
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:16.832687
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:17.833318
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:18.832775
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:19.834339
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:20.833415
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:21.835482
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:22.835765
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:23.835393
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:24.835758
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:25.832564
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:26.834116
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:27.835287
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:28.835626
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:29.835495
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:30.834581
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:31.038237
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:31.157708
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:32.156233
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:09:33.154556
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:10:48.942313
+IP: 192.168.100.50
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:10:48.955906
+IP: 192.168.100.39
+User-Agent: Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/148.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================
+
+=======================================
+[GET] STOLEN DATA!
+Timestamp: 2026-08-09 01:10:49.328394
+IP: 192.168.100.50
+User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/151.0.0.0 Safari/537.36
+Data: {
+  "cookie": "No cookie"
+}
+=======================================

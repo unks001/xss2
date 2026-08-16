@@ -1,0 +1,8 @@
+Interface: eth0, type: EN10MB, MAC: 08:00:27:4b:b0:da, IPv4: 192.168.100.39
+Starting arp-scan 1.10.0 with 256 hosts (https://github.com/royhills/arp-scan)
+192.168.100.1	a4:17:8b:8b:b5:c2	HUAWEI TECHNOLOGIES CO.,LTD
+192.168.100.50	14:ab:c5:f2:c1:cd	Intel Corporate
+192.168.100.51	c2:41:cf:32:c1:49	(Unknown: locally administered)
+
+3 packets received by filter, 0 packets dropped by kernel
+Ending arp-scan 1.10.0: 256 hosts scanned in 2.317 seconds (110.49 hosts/sec). 3 responded
